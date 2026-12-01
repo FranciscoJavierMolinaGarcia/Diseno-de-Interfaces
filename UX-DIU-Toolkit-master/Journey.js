@@ -2,144 +2,124 @@
 /*             JOURNEY.JS                  */
 /*     Datos para USER JOURNEY MAP         */   
 /*          [DIU] UX Toolkit v1.0 2019     */                        
-/*          ver 1.1 26/Feb/2022            */
+/*          ver 1.1 26/Feb/2026            */
 /*******************************************/
-    
-/****  README:       */
-/****  v.1.1 Incluye nombre de tu grupo de prácticas (Grupo.ID), curso académico y enlace a github ***/
-/****  Modifica los datos para los Journey Map (uno para cada Persona)  */
-/****  Usa los 6 pasos y sigue las instrucciones */   
-/****  Las imagenes para  'Photo', 'feelX', 'imaX' están en carpeta ./photos **/
-/****  Si se usan nuevas imágenes se deben añadir a esa carpeta **/
-/****  Los valores de rating están entre 1..5 **/
-/****  recursos de imágenes:  https://www.vectorstock.com/royalty-free-vectors/vectors-by_zdeneksasek ***/
-
-
-
 
 angular.module("angular", [])
 	.controller("controller", ["$scope", function($scope) { 
-		$scope.Grupo_ID ="DIU1.ABCDEF";
-        $scope.Curso ="2021/22";
-        $scope.Github_ID ="https://github.com/mgea/UX-DIU-Toolkit";
+		$scope.Grupo_ID ="Francisco Javier Molina García";
+        $scope.Curso ="2026/27";
+        $scope.Github_ID ="https://github.com/FranciscoJavierMolinaGarcia/Diseno-de-Interfaces";
         
 		$scope.JourneyIndex = 0;
         
         $scope.Journeys = [
 			{		
-                
                 /*************************************/
                 /**** PRIMER USER JOURNEY MAP  *******/
-                /*** Cambiar datos             *******/
+                /**** Carlos Mendoza (Usuario) *******/
                 /*************************************/
                 
 				Id: 0,
-                Name: "Zarquiel",
+                Name: "Carlos Mendoza",
                 Photo: "man.png",
 
                 /*** PASO #1: INSPIRACIÓN ***/
-                goal1: "Quiere farmear suficientes recursos para conseguir 700 gachas en el juego al que juega",
-                touch1: "Agenda personal",
+                goal1: "Quiere añadir nuevas armas, misiones y mejoras visuales a su RPG favorito antes de empezar una partida el fin de semana",
+                touch1: "Ordenador (Foros y Discord de la comunidad)",
                 feel1: "4",
-                con1: "Quiere calcular cuántas horas puede jugar al día y qué actividades le dan más gachas o recursos para conseguirlas",
+                con1: "Le cuesta encontrar recomendaciones de mods que cuenten con instrucciones y guías claras en español",
                 ima1: "cartoon-planning.png",
 
                 /*** PASO #2: DECISIÓN ***/
-                goal2: "Busca en internet las mejores rutas, misiones y eventos para farmear gachas rápidamente",
-                touch2: "Móvil",
+                goal2: "Busca el mod en portales internacionales tradicionales para descargarlo y ver cómo se instala",
+                touch2: "Ordenador (Navegador web en portales clásicos)",
                 feel2: "2",
-                con2: "Encuentra demasiadas guías, vídeos y opiniones distintas; no sabe qué método es realmente el más rentable",
+                con2: "Encuentra páginas saturadas de anuncios, botones de descarga confusos y explicaciones incompletas solo en inglés",
                 ima2: "cartoon-PCangry.png",
 
                 /*** PASO #3: ACTÚA ***/
-                goal3: "Decide farmear misiones diarias, eventos y zonas con buena recompensa para acumular recursos",
-                touch3: "Móvil (guías y eventos)",
-                feel3: "3",
-                con3: "Está preocupado porque algunos eventos tienen tiempo limitado y no quiere perder oportunidades de conseguir más gachas",
-                ima3: "cartoon-phone.png",
+                goal3: "Entra en nuestra plataforma web tras verla recomendada y filtra por su juego e idioma español",
+                touch3: "Ordenador (Buscador y filtros de nuestra web)",
+                feel3: "4",
+                con3: "Quiere asegurarse de que el mod es compatible con la versión exacta de su juego y revisar qué dependencias necesita",
+                ima3: "cartoon-PCtyping.png",
 
                 /*** PASO #4: OBSERVA ***/
-                goal4: "Sus amigos le recomiendan una página para seguir el progreso de sus recursos y tiradas",
-                touch4: "Ordenador",
-                feel4: "4",
-                con4: "Consulta cuántos recursos lleva, cuántas gachas puede obtener y qué le falta para llegar a las 700; también compara rutas de farmeo",
-                ima4: "cartoon-PCtyping.png",
+                goal4: "Consulta la pestaña obligatoria de 'Guía de instalación' y descarga el archivo directamente sin intermediarios",
+                touch4: "Ordenador (Ficha del mod - Pestaña Instalación y Descarga)",
+                feel4: "5",
+                con4: "Debe seguir los pasos de carpetas en el orden indicado para no corromper su partida guardada",
+                ima4: "cartoon-going.png",
 
                 /*** PASO #5: ANALIZA ***/
-                goal5: "Encuentra tres métodos de farmeo que encajan con el tiempo que tiene disponible",
-                touch5: "Móvil (WhatsApp)",
-                feel5: "2",
-                con5: "Pregunta a sus amigos por WhatsApp cuál método les funciona mejor, pero no responden y tiene que decidir rápido antes de que termine el evento",
-                ima5: "cartoon-phoning.png",
+                goal5: "Ya dentro del juego, consulta la 'Guía de ítems' en la web para saber dónde conseguir las nuevas armas sin tragarse spoilers",
+                touch5: "Móvil (Ficha del mod - Pestaña Guía de ítems)",
+                feel5: "4",
+                con5: "Si el mod añade muchos objetos, necesita localizar rápido el ítem concreto que busca dentro de la lista",
+                ima5: "cartoon-phone.png",
 
                 /*** PASO #6: CONCLUSIÓN ***/
-                goal6: "Consigue acumular recursos para varias gachas, pero todavía le faltan muchas para llegar a las 700",
-                touch6: "Ordenador",
-                feel6: "3",
-                con6: "Necesita una herramienta mejor para planificar sus sesiones, controlar su progreso y saber exactamente cuánto le falta para las 700 gachas",
+                goal6: "Consigue instalar el mod a la primera, obtiene los objetos nuevos en su partida y deja una valoración positiva al creador",
+                touch6: "Ordenador (Sección de comentarios y valoraciones)",
+                feel6: "5",
+                con6: "Espera que el creador mantenga actualizadas las guías cuando salga un nuevo parche del juego",
                 ima6: "cartoon-resting.png",
-                                
 			},
 			{	
                 /*************************************/
                 /**** SEGUNDO USER JOURNEY MAP *******/
-                /***      Cambiar datos        *******/
+                /**** Elena Navarro (Creadora) *******/
                 /*************************************/
                 
 				Id: 1,
-                Name: "Nico",
+                Name: "Elena Navarro",
                 Photo: "woman.png",
 
                 /*** PASO #1: INSPIRACIÓN ***/
-                goal1: "Quiere meterle muchas horas a World of Warcraft y aprovechar mejor su tiempo jugando",
-                touch1: "Agenda personal",
+                goal1: "Termina de crear y probar un mod de nuevas armaduras y misiones y quiere publicarlo para la comunidad",
+                touch1: "Ordenador (Carpeta local de desarrollo)",
                 feel1: "5",
-                con1: "Quiere organizar misiones, mazmorras, subida de nivel y quedadas con su hermandad, pero no sabe cuánto tiempo puede dedicar cada día",
-                ima1: "cartoon-going.png",
+                con1: "Sabe que si solo sube el archivo comprimido con un texto suelto recibirá decenas de mensajes por fallos de instalación",
+                ima1: "cartoon-teamthinking.png",
 
                 /*** PASO #2: DECISIÓN ***/
-                goal2: "Busca una herramienta o aplicación para planificar sus sesiones de WoW y sus objetivos dentro del juego",
-                touch2: "Ordenador (navegador)",
+                goal2: "Decide publicar su mod en nuestra plataforma para aprovechar la estructura separada de guías en español e inglés",
+                touch2: "Ordenador (Formulario de subida de mod)",
                 feel2: "4",
-                con2: "Encuentra guías, addons y webs sueltas, pero la información está repartida y no le ayuda a organizar su semana",
-                ima2: "cartoon-teamthinking.png",
+                con2: "Tiene que preparar el archivo, las capturas y redactar tanto la guía de instalación como la de ítems",
+                ima2: "cartoon-PCtyping.png",
 
                 /*** PASO #3: ACTÚA ***/
-                goal3: "Prueba a organizar sus partidas con notas en el móvil y el calendario del juego",
-                touch3: "Móvil (notas y calendario)",
-                feel3: "2",
-                con3: "Se le olvida apuntar las quedadas de hermandad y pierde sesiones de banda o mazmorras importantes",
-                ima3: "cartoon-phoningangry.png",
+                goal3: "Rellena los apartados estructurados de instalación paso a paso y enumera los ítems añadidos con su método de obtención",
+                touch3: "Ordenador (Editor de guías de instalación e ítems)",
+                feel3: "3",
+                con3: "Redactar la lista de ítems y dejarla disponible en español e inglés requiere dedicación, aunque evita maquetarlo todo en un único cuadro de texto",
+                ima3: "cartoon-PChard.png",
 
                 /*** PASO #4: OBSERVA ***/
-                goal4: "Busca una aplicación donde pueda guardar personajes, objetivos, horarios y actividades de WoW",
-                touch4: "Móvil (webapp)",
-                feel4: "2",
-                con4: "Las opciones que encuentra no permiten ver de forma clara sus personajes, sus metas semanales ni las quedadas con la hermandad",
-                ima4: "cartoon-phone-street.png",
+                goal4: "Publica el mod y comparte el enlace directo en sus redes sociales y servidores de Discord hispanohablantes",
+                touch4: "Móvil y Ordenador (Página pública del mod)",
+                feel4: "5",
+                con4: "Está pendiente de los primeros comentarios por si algún jugador detecta algún problema de compatibilidad",
+                ima4: "cartoon-phone-sitting.png",
 
                 /*** PASO #5: ANALIZA ***/
-                goal5: "Crea una cuenta en una aplicación para planificar sus sesiones de WoW",
-                touch5: "Ordenador (webapp)",
+                goal5: "Un usuario pregunta cómo fabricar una de las armaduras y Elena detecta que faltaba especificar un material en la guía",
+                touch5: "Ordenador (Panel de comentarios y edición de guía)",
                 feel5: "3",
-                con5: "El registro le pide muchos datos y la interfaz le resulta poco clara, aunque ve que podría ser útil si funcionara bien",
-                ima5: "cartoon-phone-sitting.png",
+                con5: "Necesita poder editar rápidamente ese punto concreto de la guía de ítems sin tener que volver a subir el archivo del mod",
+                ima5: "cartoon-phoningangry.png",
 
                 /*** PASO #6: CONCLUSIÓN ***/
-                goal6: "Consigue organizar mejor sus horas de juego, pero sigue necesitando una herramienta más completa",
-                touch6: "Ordenador (planificación guardada)",
-                feel6: "2",
-                con6: "Puede apuntar algunas sesiones, pero quiere ver sus personajes, progresos, objetivos semanales y quedadas de hermandad todo en un mismo sitio",
-                ima6: "cartoon-PChard.png",
-                
-                
-                
+                goal6: "Actualiza la guía al momento y comprueba que las descargas suben con valoraciones positivas y sin dudas repetidas",
+                touch6: "Ordenador (Estadísticas y comentarios del mod)",
+                feel6: "5",
+                con6: "Quiere seguir ampliando su mod sabiendo que los jugadores entienden cómo instalarlo y conseguir todo su contenido",
+                ima6: "cartoon-resting.png",
 			}
 		];
         
 		$scope.model = $scope.Journeys[0];
 
 	}])
-
-
-
