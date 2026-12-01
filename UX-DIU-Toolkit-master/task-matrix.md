@@ -2,51 +2,48 @@
 
 ## Proyecto: Página web de mods
 
-Se define en la siguiente tabla las funcionalidades de nuestro sitio web, 
-los grupos de usuarios que las utilizarán y su frecuencia de uso.  
-Las funcionalidades más importantes aparecen en negrita.
+Se definen en la siguiente tabla las funcionalidades de nuestra aplicación web, los 4 grupos de usuarios que la utilizarán y su frecuencia de uso (**H** = High/Alta, **M** = Medium/Media, **L** = Low/Baja, **-** = No disponible para ese rol).  
+Las funcionalidades principales aparecen marcadas en **negrita**.
 
-| Funcionalidad | Grupo de usuarios | Frecuencia de uso | Importancia |
-|---|---|---|---|
-| **Buscar mods por nombre, juego o categoría** | Visitantes y usuarios registrados | High | **Alta** |
-| **Descargar mods** | Visitantes y usuarios registrados | High | **Alta** |
-| **Ver la página de cada mod con descripción, imágenes y archivos** | Visitantes y usuarios registrados | High | **Alta** |
-| **Subir un mod** | Creadores de mods | Medium | **Alta** |
-| **Registrarse e iniciar sesión** | Visitantes, usuarios y creadores | Medium | **Alta** |
-| **Ver mods por juegos** | Visitantes y usuarios registrados | High | **Alta** |
-| **Ver mods por categorías** | Visitantes y usuarios registrados | High | **Alta** |
-| **Filtrar mods por fecha, popularidad, valoración o tamaño** | Visitantes y usuarios registrados | High | **Alta** |
-| **Comentar en la página de un mod** | Usuarios registrados | Medium | **Alta** |
-| **Valorar o dar “me gusta” a un mod** | Usuarios registrados | Medium | **Alta** |
-| **Subir imágenes o capturas del mod** | Creadores de mods | Medium | **Alta** |
-| **Editar la información de un mod subido** | Creadores de mods | Low | **Alta** |
-| **Eliminar un mod subido** | Creadores de mods | Low | **Alta** |
-| Ver mods más populares | Visitantes y usuarios registrados | High | Media |
-| Ver mods recién subidos | Visitantes y usuarios registrados | High | Media |
-| Ver mods actualizados recientemente | Visitantes y usuarios registrados | Medium | Media |
-| Ver el perfil de un usuario | Visitantes y usuarios registrados | Medium | Media |
-| Ver los mods subidos por un creador | Visitantes y usuarios registrados | Medium | Media |
-| Seguir a un creador de mods | Usuarios registrados | Low | Baja |
-| Ver el historial de versiones de un mod | Visitantes y usuarios registrados | Medium | Media |
-| Descargar una versión concreta de un mod | Visitantes y usuarios registrados | Medium | Media |
-| Ver los cambios o novedades de cada versión (*changelog*) | Visitantes y usuarios registrados | Medium | Media |
-| Subir una nueva versión de un mod | Creadores de mods | Low | Media |
-| Indicar los requisitos o dependencias de un mod | Creadores de mods | Low | Media |
-| Ver mods compatibles o relacionados | Visitantes y usuarios registrados | Medium | Baja |
-| Reportar errores o bugs de un mod | Usuarios registrados | Low | Media |
-| Responder o gestionar los errores reportados | Creadores de mods | Low | Media |
-| Crear colecciones o modpacks con varios mods | Usuarios registrados | Low | Media |
-| Ver colecciones creadas por otros usuarios | Visitantes y usuarios registrados | Medium | Baja |
-| Guardar mods en favoritos | Usuarios registrados | Medium | Baja |
-| Ver el historial de descargas del usuario | Usuarios registrados | Low | Baja |
-| Recibir notificaciones de actualizaciones de mods seguidos | Usuarios registrados | Low | Baja |
-| Buscar usuarios, juegos o mods desde un buscador global | Todos los visitantes | Medium | Media |
-| Ver etiquetas de un mod, como “Rendimiento”, “Gráficos” o “Misiones” | Visitantes y usuarios registrados | Medium | Media |
-| Añadir etiquetas a un mod | Creadores de mods | Low | Baja |
-| Reportar un mod o comentario inadecuado | Usuarios registrados | Low | Media |
-| Revisar mods y comentarios reportados | Administrador | Low | Media |
-| Eliminar contenido inapropiado | Administrador | Low | Media |
-| Administrar usuarios y permisos | Administrador | Low | Media |
-| Ver estadísticas de la web: usuarios, mods y descargas | Administrador | Low | Media |
-| Recuperar contraseña | Usuarios registrados | Low | Media |
-| Añadir¨: 4 usuarios en columnas, comprobar sistemas de usuarios
+| Funcionalidad | Visitantes | Usuarios registrados | Creadores de mods | Administrador |
+| :--- | :---: | :---: | :---: | :---: |
+| **Buscar mods por nombre, juego, categoría o usuario** | H | H | M | M |
+| **Filtrar mods por idioma de guías (ES/EN), fecha, popularidad, valoración o tamaño** | H | H | M | L |
+| **Ver la ficha del mod (descripción, imágenes, requisitos y archivos)** | H | H | M | M |
+| **Consultar la Guía de instalación del mod (ES/EN)** | H | H | M | L |
+| **Consultar la Guía de ítems y cómo conseguirlos (ES/EN)** | M | H | M | L |
+| **Descargar mods (última versión o versión concreta)** | H | H | M | L |
+| Ver mods por juegos y categorías | H | H | M | L |
+| Ver mods más populares, recién subidos o actualizados recientemente | H | H | M | L |
+| Ver el historial de versiones y novedades (*changelog*) | M | M | M | L |
+| Ver etiquetas de un mod (ej. “Rendimiento”, “Gráficos”, “Misiones”) | M | M | M | L |
+| Ver mods compatibles o relacionados | M | M | L | - |
+| **Registrarse en la plataforma** | H | - | - | - |
+| **Iniciar y cerrar sesión** | H | H | H | H |
+| Recuperar contraseña | L | L | L | L |
+| Gestionar cuenta y editar perfil personal | - | M | M | L |
+| Ver el perfil público de un usuario y los mods subidos por un creador | M | M | M | L |
+| **Comentar en la página de un mod** | - | M | M | L |
+| **Valorar o dar “me gusta” a un mod** | - | M | M | - |
+| Guardar mods en favoritos | - | M | M | - |
+| Seguir a un creador de mods | - | L | L | - |
+| Recibir notificaciones de actualizaciones de mods seguidos | - | M | M | - |
+| Ver el historial de descargas propias | - | L | L | - |
+| Crear colecciones o listas con varios mods | - | L | L | - |
+| Ver colecciones creadas por otros usuarios | M | M | L | - |
+| Reportar errores (*bugs*) de un mod | - | L | L | - |
+| Reportar un mod o comentario inadecuado | - | L | L | - |
+| **Publicar un nuevo mod y subir archivos** | - | - | H | - |
+| **Crear y editar la Guía de instalación obligatoria (ES/EN)** | - | - | H | L |
+| **Crear y editar la Guía de ítems y obtención (ES/EN)** | - | - | H | L |
+| **Subir imágenes o capturas del mod** | - | - | M | - |
+| **Editar la información de un mod subido** | - | - | M | L |
+| **Eliminar un mod propio** | - | - | L | - |
+| Subir una nueva versión y su *changelog* | - | - | M | - |
+| Indicar requisitos, dependencias y etiquetas del mod | - | - | M | - |
+| Responder o gestionar los errores (*bugs*) reportados en sus mods | - | - | M | - |
+| Revisar mods y comentarios reportados | - | - | - | H |
+| Verificar archivos y eliminar contenido inadecuado o malicioso | - | - | - | H |
+| Administrar usuarios y permisos (roles) | - | - | - | M |
+| Gestionar catálogo de juegos y categorías disponibles | - | - | - | L |
+| Ver estadísticas de la web (usuarios, mods y descargas) | - | - | - | M |
