@@ -6,7 +6,7 @@ Se definen en la siguiente tabla las funcionalidades de nuestra aplicación web,
 Las funcionalidades principales aparecen marcadas en **negrita**.
 
 | Funcionalidad | Visitantes | Usuarios registrados | Creadores de mods | Administrador |
-| :--- | :---: | :---: | :---: | :---: |
+| :--- | :---: | :---: | :---: | :---: | 
 | **Buscar mods por nombre, juego, categoría o usuario** | H | H | M | M |
 | **Filtrar mods por idioma de guías (ES/EN), fecha, popularidad, valoración o tamaño** | H | H | M | L |
 | **Ver la ficha del mod (descripción, imágenes, requisitos y archivos)** | H | H | M | M |
